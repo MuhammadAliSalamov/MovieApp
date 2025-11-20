@@ -1,0 +1,26 @@
+[
+  {
+    "Genre": 2,
+    "Watched": false,
+    "Title": "Lol",
+    "Year": 2005
+  },
+  {
+    "Genre": 5,
+    "Watched": true,
+    "Title": "\u0000\u0000\u0000",
+    "Year": 25
+  },
+  {
+    "Genre": 5,
+    "Watched": true,
+    "Title": "loooll",
+    "Year": 2
+  },
+  {
+    "Genre": 5,
+    "Watched": true,
+    "Title": "5",
+    "Year": 5
+  }
+]

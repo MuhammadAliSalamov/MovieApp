@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "sOqKRiGpr+0=",
+  "success": true,
+  "projectFilePath": "E:\\Code Academy\\MovieApp\\MovieApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\feroa\\.nuget\\packages\\newtonsoft.json\\13.0.4\\newtonsoft.json.13.0.4.nupkg.sha512"
+  ],
+  "logs": []
+}
